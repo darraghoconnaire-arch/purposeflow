@@ -1,0 +1,5 @@
+{
+  "profile": ["ads", "analytics", "safety"],
+  "messages": ["safety"],
+  "purchases": ["fraud", "billing"]
+}

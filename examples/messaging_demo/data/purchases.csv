@@ -1,0 +1,5 @@
+purchase_id,user_id,amount_eur,billing_country,card_country
+p1,u1,24.99,IE,IE
+p2,u2,899.00,IE,US
+p3,u4,12.50,IE,IE
+p4,u3,640.00,IE,IE

@@ -1,0 +1,44 @@
+{
+  "ads_by_city": {
+    "approved_at": "2026-12-17T13:40:25+00:00",
+    "approved_by": "Demo Reviewer",
+    "note": "Example approval for the demo",
+    "purpose": "ads",
+    "sha256": "3b9a091a77d2d860a868ff2f4afa144a805552015b3f3144f311403d0992fbc1"
+  },
+  "ads_from_stats": {
+    "approved_at": "2026-12-17T13:40:25+00:00",
+    "approved_by": "Demo Reviewer",
+    "note": "Example approval for the demo",
+    "purpose": "ads",
+    "sha256": "1a3b0163b069fe5c30e80ddeb5cc6f18c5c030728d26dcb14a59c67203ff3ee8"
+  },
+  "build_ad_interests": {
+    "approved_at": "2026-12-17T13:40:25+00:00",
+    "approved_by": "Demo Reviewer",
+    "note": "Example approval for the demo",
+    "purpose": "ads",
+    "sha256": "7d6715e3a0983f8badf0f857b1f8b067e8cc0f62b5ac63e79b799713d4d25318"
+  },
+  "detect_spam": {
+    "approved_at": "2026-12-17T13:40:25+00:00",
+    "approved_by": "Demo Reviewer",
+    "note": "Example approval for the demo",
+    "purpose": "safety",
+    "sha256": "2cf674d2763434498e66ec639f71e314959c442bcced478e50c0f477a04645f0"
+  },
+  "fraud_score": {
+    "approved_at": "2026-12-17T13:40:25+00:00",
+    "approved_by": "Demo Reviewer",
+    "note": "Example approval for the demo",
+    "purpose": "fraud",
+    "sha256": "fc9d8e7b0a927109ee8696a42301fb64559a02fbe35fe529cd5c5efb71e91cc9"
+  },
+  "message_stats": {
+    "approved_at": "2026-12-17T13:40:25+00:00",
+    "approved_by": "Demo Reviewer",
+    "note": "Example approval for the demo",
+    "purpose": "safety",
+    "sha256": "dcb6ab022861f237cabd1da33233d59322c452fbfa90340aeeeb06a85fbf0eb2"
+  }
+}
