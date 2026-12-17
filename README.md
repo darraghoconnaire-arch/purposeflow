@@ -262,7 +262,7 @@ sandbox isn't working.
 
 ## How this was built
 
-Built by Darragh O'Connaire with help from Claude, an AI coding assistant,
+Built by Darragh O Conaire with help from Claude, an AI coding assistant,
 which wrote most of the code. I chose the problem, set the direction and
 reviewed the result.
 <!-- TODO: update this once you can explain each part in your own words, so it stays exactly true. -->
@@ -274,7 +274,7 @@ Questions or feedback? Reach me on [LinkedIn](https://www.linkedin.com/in/darrag
 ## Credits
 
 Concept from Meta's engineering post linked above. All data in `examples/` is fake.
-Code by Darragh O'Connaire, with Claude (Anthropic) as AI coding assistant.
+Code by Darragh O Conaire, with Claude (Anthropic) as AI coding assistant.
 
 ## License
 
