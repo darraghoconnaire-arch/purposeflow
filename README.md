@@ -269,7 +269,7 @@ reviewed the result.
 
 ## Contact
 
-<!-- TODO: add your LinkedIn link, e.g. "Questions or feedback? Reach me on [LinkedIn](https://www.linkedin.com/in/...)." -->
+Questions or feedback? Reach me on [LinkedIn](https://www.linkedin.com/in/darragh-o-conaire-bab63a372).
 
 ## Credits
 
