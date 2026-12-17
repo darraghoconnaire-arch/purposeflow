@@ -4,7 +4,8 @@
 
 A tiny **information-flow-control** engine that enforces **purpose limitation**
 on a data pipeline. I built it to understand the ideas in Meta's engineering post
-[*Policy Zones: How Meta enforces purpose limitation at scale in batch processing systems*](https://engineering.fb.com/2025/07/23/security/policy-zones-meta-purpose-limitation-batch-processing-systems/) (July 2025).
+[*Policy Zones: How Meta enforces purpose limitation at scale in batch processing systems*](https://engineering.fb.com/2025/07/23/security/policy-zones-meta-purpose-limitation-batch-processing-systems/) 
+by Lucas Waye, Wenlong Dong, Boris Shulman, Yizhou Yan and Yuxuan Zhang (July 2025).
 
 > Educational project. Not affiliated with Meta. Not a legal compliance tool.
 
