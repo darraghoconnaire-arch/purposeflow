@@ -10,9 +10,21 @@ on a data pipeline. I built it to understand the ideas in Meta's engineering pos
 
 ## The problem
 
-<!-- TODO (write this yourself, 3–5 sentences): What is purpose limitation
-(GDPR Article 5(1)(b))? Why is it hard to guarantee when data passes through
-thousands of automated jobs? -->
+Under GDPR's **purpose limitation** principle (Article 5(1)(b)), personal data
+collected for one purpose must not be reused for an incompatible one. A private
+message you sent so the platform could deliver it, or check it for spam,
+shouldn't quietly end up choosing which ads you see.
+
+Promising that is easy. Proving it is hard. In a large company, data flows
+through thousands of automated jobs that join, copy and summarise tables, and a
+restriction attached to the original data is easily lost along the way. Copy
+message data into a "stats" table, and the stats table looks like ordinary data.
+Nobody can check every flow by hand.
+
+Meta's answer, described in the post above, is **information flow control**:
+attach the allowed purposes to the data itself, carry them through every job
+automatically, and block any job whose purpose isn't allowed. purposeflow is a
+small working model of that idea.
 
 ## What it does
 
